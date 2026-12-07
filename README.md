@@ -1,2 +1,2 @@
-# zyjia.github.io
-我的个人主页
+https://github.com/EDT-Pages/EDT-Pages.github.io
+# EDT-Pages.github.io
